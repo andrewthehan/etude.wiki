@@ -1,3 +1,5 @@
+Work in progress.
+
 # Infinotes
 
 ## What is Infinotes?
