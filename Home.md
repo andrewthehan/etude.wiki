@@ -1,10 +1,10 @@
-Work in progress.
+**Work In Progress.**
 
-# Infinotes
+# Java Music Theory API (JMTAPI)
 
-## What is Infinotes?
+## What is JMTAPI?
 
-Infinotes is a Music Theory API for Java.
+JMTAPI is a Music Theory API for Java.
 
 ## Basic Usage
 
