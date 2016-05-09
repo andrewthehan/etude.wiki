@@ -18,19 +18,19 @@ There are two overloaded methods for `asList`:
 
 The first returns an `List<Letter>` with all `Letter`s starting from `A` and ending on `G`.
 ```java
-    static final List<Letter> asList()
+static final List<Letter> asList()
 ```
 The second returns a rotated `List<Letter>` that uses the input `startingLetter` as its starting `Letter`.
 ```java
-    static final List<Letter> asList(Letter startingLetter)
+static final List<Letter> asList(Letter startingLetter)
 ```
 ### Usage
 Here is an example usage of `asList`.
 ```java
-    List<Letter> letters = Letter.asList(Letter.C);
-    letters.add(letters.get(0));
-    // prints "CDEFGABC"
-    letters.forEach(System.out::print);
+List<Letter> letters = Letter.asList(Letter.C);
+letters.add(letters.get(0));
+// prints "CDEFGABC"
+letters.forEach(System.out::print);
 ```
 The first line instantiates a `List<Letter>` containing the `Letter`s `C` to `B`. By adding `letters.get(0)`, the first `Letter` of the list, `C` is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
 
@@ -38,20 +38,20 @@ The first line instantiates a `List<Letter>` containing the `Letter`s `C` to `B`
 ### Description
 This method converts the input `letterChar` into a `Letter` object. Because `Letter` is an enum, this method does not instantiate any objects.
 ```java
-    static final Letter fromChar(char letterChar)
+static final Letter fromChar(char letterChar)
 ```
 ### Usage
 Here is an example usage of `fromChar`.
 ```java
-    char character = 'a';
-    // prints "A"
-    System.out.print(Letter.fromChar(character));
+char character = 'a';
+// prints "A"
+System.out.print(Letter.fromChar(character));
 ```
 ## `getOffset`
 ### Description
 This method returns the `offset` amount for the `Letter`.
 ```java
-    final int getOffset()
+final int getOffset()
 ```
 The follow table lists each `Letter` with its corresponding `offset` value.
 
@@ -71,8 +71,8 @@ The `offset` values come from each `Letter`'s distance from the start of the con
 ### Usage
 Here is an example usage of `getOffset`.
 ```java
-    // prints "9"
-    System.out.print(Letter.A.getOffset());
+// prints "9"
+System.out.print(Letter.A.getOffset());
 ```
 ## `iterator`
 ### Description
@@ -80,17 +80,17 @@ There are two overloaded methods for `iterator`:
 
 The first returns an `Iterator<Letter>` with all `Letter`s starting from `A` and ending on `G`.
 ```java
-    static final Iterator<Letter> iterator()
+static final Iterator<Letter> iterator()
 ```
 The second returns a rotated `Iterator<Letter>` that uses the input `startingLetter` as its starting `Letter`.
 ```java
-    static final Iterator<Letter> iterator(Letter startingLetter)
+static final Iterator<Letter> iterator(Letter startingLetter)
 ```
 ### Usage
 Here is an example usage of `iterator`.
 ```java
-    // prints "CDEFGAB"
-    Letter.iterator(Letter.C).forEachRemaining(System.out::print);
+// prints "CDEFGAB"
+Letter.iterator(Letter.C).forEachRemaining(System.out::print);
 ```
 While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale. If a full scale (or more cycles through all the `Letter`s) is required, consider using [`asList`](#aslist) instead.
 
