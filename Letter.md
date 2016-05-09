@@ -31,7 +31,7 @@ Here is an example usage of `iterator`.
     // prints "CDEFGABC"
     letters.forEach(System.out::print);
 
-The first line instantiates a `List<Letter>` containing the `letter`s `C` to `B`. By adding `letters.get(0)`, the first `letter` of the list, `C`, is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `letter` with the concept of an `accidental`.
+The first line instantiates a `List<Letter>` containing the `letter`s `C` to `B`. By adding `letters.get(0)`, the first `letter` of the list, `C` is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `letter` with the concept of an `accidental`.
 
 ## `fromChar`
 ### Description
