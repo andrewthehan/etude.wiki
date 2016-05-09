@@ -1,5 +1,5 @@
-### Home
-- [Overview](Overview)
+### JMTAPI
+- [Home](Home)
 - [Installation](Installation)
 - [Getting Started](Getting Started)
 
