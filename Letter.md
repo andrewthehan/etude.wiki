@@ -9,6 +9,8 @@
 # Description
 `Letter` is the lowest level entity in JMTAPI. It can take one of seven possible values: `A`, `B`, `C`, `D`, `E`, `F`, and `G`. Each `Letter` contains an `offset` value determined by its distance from the start of the containing octave.
 
+Source code can be found <a href="https://github.com/andrewthehan/jmtapi/blob/master/src/main/java/jmtapi/theory/Letter.java" target="_blank">here</a>
+
 # Methods
 ## `asList`
 ### Description
