@@ -94,6 +94,6 @@ Here is an example usage of `iterator`.
 While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale.
 
 # References
-- [Key](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
-- [Pitch](Pitch), a `Letter` with the concepts of an [`Accidental`](Accidental) and an `octave`.
-- [Note](Note), a `Letter` with the concepts of an [`Accidental`](Accidental), an `octave`, and a [`Value`](Value).
+- [`Key`](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
+- [`Pitch`](Pitch), a `Letter` with the concepts of an [`Accidental`](Accidental) and an `octave`.
+- [`Note`](Note), a `Letter` with the concepts of an [`Accidental`](Accidental), an `octave`, and a [`Value`](Value).
