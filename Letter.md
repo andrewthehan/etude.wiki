@@ -1,4 +1,3 @@
-# Table of Contents
 - [Description](#description)
 - [Methods](#methods)
   - [`asList`](#aslist)
