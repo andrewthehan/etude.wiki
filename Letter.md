@@ -5,7 +5,7 @@
   - [`fromChar`](#fromchar)
   - [`getOffset`](#getoffset)
   - [`iterator`](#iterator)
-- [References](#references)
+- [See also](#see-also)
 
 # Description
 `Letter` is the lowest level entity in JMTAPI. It can take one of seven possible values: `A`, `B`, `C`, `D`, `E`, `F`, and `G`. Each `Letter` contains an `offset` value determined by its distance from the start of the containing octave.
@@ -93,7 +93,7 @@ Here is an example usage of `iterator`.
 ```
 While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale.
 
-# References
+# See also
 - [`Key`](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
 - [`Pitch`](Pitch), a `Letter` with the concepts of an [`Accidental`](Accidental) and an `octave`.
 - [`Note`](Note), a `Letter` with the concepts of an [`Accidental`](Accidental), an `octave`, and a [`Value`](Value).
