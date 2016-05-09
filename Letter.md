@@ -8,18 +8,18 @@
 - [References](#references)
 
 # Description
-A `letter` is the lowest level entity in JMTAPI. It can take one of seven possible values: `A`, `B`, `C`, `D`, `E`, `F`, and `G`. Each `letter` contains an `offset` value determined by its distance from the start of the containing octave.
+`Letter` is the lowest level entity in JMTAPI. It can take one of seven possible values: `A`, `B`, `C`, `D`, `E`, `F`, and `G`. Each `Letter` contains an `offset` value determined by its distance from the start of the containing octave.
 
 # Methods
 ## `asList`
 ### Description
 There are two overloaded methods for `asList`:
 
-The first returns an `List<Letter>` with all `letter`s starting from `A` and ending on `G`.
+The first returns an `List<Letter>` with all `Letter`s starting from `A` and ending on `G`.
 
     static final List<Letter> asList()
 
-The second returns a rotated `List<Letter>` that uses the input `startingLetter` as its starting `letter`.
+The second returns a rotated `List<Letter>` that uses the input `startingLetter` as its starting `Letter`.
 
     static final List<Letter> asList(Letter startingLetter)
 
@@ -31,11 +31,11 @@ Here is an example usage of `asList`.
     // prints "CDEFGABC"
     letters.forEach(System.out::print);
 
-The first line instantiates a `List<Letter>` containing the `letter`s `C` to `B`. By adding `letters.get(0)`, the first `letter` of the list, `C` is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `letter` with the concept of an `accidental`.
+The first line instantiates a `List<Letter>` containing the `Letter`s `C` to `B`. By adding `letters.get(0)`, the first `Letter` of the list, `C` is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
 
 ## `fromChar`
 ### Description
-This method converts the input `letterChar` into a `letter` object. Because `Letter` is an enum, this method does not instantiate any objects.
+This method converts the input `letterChar` into a `Letter` object. Because `Letter` is an enum, this method does not instantiate any objects.
 
     static final Letter fromChar(char letterChar)
 
@@ -48,11 +48,11 @@ Here is an example usage of `fromChar`.
 
 ## `getOffset`
 ### Description
-This method returns the `offset` amount for the `letter`.
+This method returns the `offset` amount for the `Letter`.
 
     final int getOffset()
 
-The follow table lists each `letter` with its corresponding `offset` value.
+The follow table lists each `Letter` with its corresponding `offset` value.
 
 | Letter | Offset |
 |--------|--------|
@@ -65,7 +65,7 @@ The follow table lists each `letter` with its corresponding `offset` value.
 | G      | 7      |
 
 ##### Where did these `offset` values come from? 
-The `offset` values come from each `letter`'s distance from the start of the containing octave following the conventions established by the [Scientific Pitch Notation](https://en.wikipedia.org/wiki/Scientific_pitch_notation). The convention starts each new octave on `C`. This is why the `offset` value for `C` is 0. Similarly, the note at the end of an octave, `B`, has the largest `offset` value, 11. 
+The `offset` values come from each `Letter`'s distance from the start of the containing octave following the conventions established by the [Scientific Pitch Notation](https://en.wikipedia.org/wiki/Scientific_pitch_notation). The convention starts each new octave on `C`. This is why the `offset` value for `C` is 0. Similarly, the note at the end of an octave, `B`, has the largest `offset` value, 11. 
 
 ### Usage
 Here is an example usage of `getOffset`.
@@ -77,11 +77,11 @@ Here is an example usage of `getOffset`.
 ### Description
 There are two overloaded methods for `iterator`:
 
-The first returns an `Iterator<Letter>` with all `letter`s starting from `A` and ending on `G`.
+The first returns an `Iterator<Letter>` with all `Letter`s starting from `A` and ending on `G`.
 
     static final Iterator<Letter> iterator()
 
-The second returns a rotated `Iterator<Letter>` that uses the input `startingLetter` as its starting `letter`.
+The second returns a rotated `Iterator<Letter>` that uses the input `startingLetter` as its starting `Letter`.
 
     static final Iterator<Letter> iterator(Letter startingLetter)
 
@@ -94,4 +94,6 @@ Here is an example usage of `iterator`.
 While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale.
 
 # References
-- [Key](Key), a `letter` with the concept of an `accidental`
+- [Key](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
+- [Pitch](Pitch), a `Letter` with the concepts of an [`Accidental`](Accidental) and an `octave`.
+- [Note](Note), a `Letter` with the concepts of an [`Accidental`](Accidental), an `octave`, and a [`Value`](Value).
