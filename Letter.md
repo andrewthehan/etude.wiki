@@ -24,7 +24,7 @@ The second returns a rotated `List<Letter>` that uses the input `startingLetter`
     static final List<Letter> asList(Letter startingLetter)
 
 ### Usage
-Here is an example usage of `iterator`.
+Here is an example usage of `asList`.
 
     List<Letter> letters = Letter.asList(Letter.C);
     letters.add(letters.get(0));
