@@ -42,8 +42,8 @@ This method converts the input `letterChar` into a `letter` object. Because `Let
 ### Usage
 Here is an example usage of `fromChar`.
 
-    char character = 'C'
-    // prints "C"
+    char character = 'a';
+    // prints "A"
     System.out.print(Letter.fromChar(character));
 
 ## `getOffset`
