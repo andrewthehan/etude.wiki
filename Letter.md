@@ -92,7 +92,7 @@ Here is an example usage of `iterator`.
     // prints "CDEFGAB"
     Letter.iterator(Letter.C).forEachRemaining(System.out::print);
 ```
-While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale.
+While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale. If a full scale (or more cycles through all the `Letter`s) is required, consider using [`asList`](#aslist) instead.
 
 # See also
 - [`Key`](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
