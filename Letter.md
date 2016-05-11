@@ -2,8 +2,9 @@
 - [Methods](#methods)
   - [`asList`](#aslist)
   - [`fromChar`](#fromchar)
-  - [`getOffset`](#getoffset)
   - [`iterator`](#iterator)
+  - [Getters](#getters)
+    - [`getOffset`](#getoffset)
 - [See also](#see-also)
 
 # Description
@@ -47,33 +48,6 @@ char character = 'a';
 // prints "A"
 System.out.print(Letter.fromChar(character));
 ```
-## `getOffset`
-### Description
-This method returns the `offset` amount for the `Letter`.
-```java
-final int getOffset()
-```
-The follow table lists each `Letter` with its corresponding `offset` value.
-
-| Letter | Offset |
-|--------|--------|
-| A      | 9      |
-| B      | 11     |
-| C      | 0      |
-| D      | 2      |
-| E      | 4      |
-| F      | 5      |
-| G      | 7      |
-
-##### Where did these `offset` values come from? 
-The `offset` values come from each `Letter`'s distance from the start of the containing octave following the conventions established by the [Scientific Pitch Notation](https://en.wikipedia.org/wiki/Scientific_pitch_notation). The convention starts each new octave on `C`. This is why the `offset` value for `C` is 0. Similarly, the note at the end of an octave, `B`, has the largest `offset` value, 11. 
-
-### Usage
-Here is an example usage of `getOffset`.
-```java
-// prints "9"
-System.out.print(Letter.A.getOffset());
-```
 ## `iterator`
 ### Description
 There are two overloaded methods for `iterator`:
@@ -93,6 +67,28 @@ Here is an example usage of `iterator`.
 Letter.iterator(Letter.C).forEachRemaining(System.out::print);
 ```
 While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale. If a full scale (or more cycles through all the `Letter`s) is required, consider using [`asList`](#aslist) instead.
+
+## Getters
+## `getOffset`
+### Description
+This method returns the `offset` amount for the `Letter`.
+```java
+final int getOffset()
+```
+The follow table lists each `Letter` with its corresponding `offset` value.
+
+| Letter | Offset |
+|--------|--------|
+| A      | 9      |
+| B      | 11     |
+| C      | 0      |
+| D      | 2      |
+| E      | 4      |
+| F      | 5      |
+| G      | 7      |
+
+##### Where did these `offset` values come from? 
+The `offset` values come from each `Letter`'s distance from the start of the containing octave following the conventions established by the [Scientific Pitch Notation](https://en.wikipedia.org/wiki/Scientific_pitch_notation). The convention starts each new octave on `C`. This is why the `offset` value for `C` is 0. Similarly, the note at the end of an octave, `B`, has the largest `offset` value, 11.
 
 # See also
 - [`Key`](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
