@@ -63,7 +63,7 @@ static final Iterator<Letter> iterator(Letter startingLetter)
 ### Usage
 Here is an example usage of `iterator`.
 ```java
-// prints "CDEFGAB"
+// prints "CDEFGABCDEFGAB..." repeated indefinitely
 Letter.iterator(Letter.C).forEachRemaining(System.out::print);
 ```
 While the output resembles the notes from the C Major scale, this is obviously missing the last `C` to complete the full scale. If a full scale (or more cycles through all the `Letter`s) is required, consider using [`asList`](#aslist) instead.
