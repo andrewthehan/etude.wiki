@@ -52,11 +52,11 @@ System.out.print(Letter.fromChar(character));
 ### Description
 There are two overloaded methods for `iterator`:
 
-The first returns an `Iterator<Letter>` with all `Letter`s starting from `A` and ending on `G`.
+The first returns an `Iterator<Letter>` with all `Letter`s looped indefinitely starting from `A`.
 ```java
 static final Iterator<Letter> iterator()
 ```
-The second returns a rotated `Iterator<Letter>` that uses the input `startingLetter` as its starting `Letter`.
+The second returns an `Iterator<Letter>` with all `Letter`s looped indefinitely that uses the input `startingLetter` as its starting `Letter`.
 ```java
 static final Iterator<Letter> iterator(Letter startingLetter)
 ```
