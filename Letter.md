@@ -3,6 +3,7 @@
   - [`asList`](#aslist)
   - [`fromChar`](#fromchar)
   - [`iterator`](#iterator)
+  - [`stream`](#stream)
   - [Getters](#getters)
     - [`getOffset`](#getoffset)
 - [See also](#see-also)
@@ -65,6 +66,24 @@ Here is an example usage of `iterator`.
 ```java
 // prints "CDEFGABCDEFGAB..." repeated indefinitely
 Letter.iterator(Letter.C).forEachRemaining(System.out::print);
+```
+## `stream`
+### Description
+There are two overloaded methods for `stream`:
+
+The first returns an `Stream<Letter>` with all `Letter`s looped indefinitely starting from `A`.
+```java
+static final Stream<Letter> stream()
+```
+The second returns an `Stream<Letter>` with all `Letter`s looped indefinitely that uses the input `startingLetter` as its starting `Letter`.
+```java
+static final Stream<Letter> stream(Letter startingLetter)
+```
+### Usage
+Here is an example usage of `iterator`.
+```java
+// prints "CDEFGABC"
+Letter.stream(Letter.C).limit(8).forEach(System.out::print);
 ```
 ## Getters
 ## `getOffset`
