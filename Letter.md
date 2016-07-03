@@ -80,7 +80,7 @@ The second returns an `Stream<Letter>` with all `Letter`s looped indefinitely th
 static final Stream<Letter> stream(Letter startingLetter)
 ```
 ### Usage
-Here is an example usage of `iterator`.
+Here is an example usage of `stream`.
 ```java
 // prints "CDEFGABC"
 Letter.stream(Letter.C).limit(8).forEach(System.out::print);
