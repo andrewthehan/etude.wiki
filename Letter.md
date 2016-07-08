@@ -47,8 +47,9 @@ static final Letter fromChar(char letterChar)
 Here is an example usage of `fromChar`.
 ```java
 char character = 'a';
-// prints "A"
-System.out.print(Letter.fromChar(character));
+Letter letter = Letter.fromChar(character);
+// prints "true"
+System.out.print(Letter.A == letter);
 ```
 ## `isValid`
 ### Description
