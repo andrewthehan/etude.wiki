@@ -52,7 +52,7 @@ System.out.print(Letter.fromChar(character));
 ```
 ## `isValid`
 ### Description
-This method checks whether the input `letterChar` is a valid character representation of a `Letter`. For the sake of simplifying its use, it accepts both uppercase and lowercase letters. This returns true if and only if the `letterChar` is one of the following: `A`, `B`, `C`, `D`, `E`, `F`, `G`, `a`, `b`, `c`, `d`, `e`, `f`, or `g`.
+This method checks whether the input `letterChar` is a valid character representation of a `Letter`. For the sake of simplifying its use, it accepts both uppercase and lowercase letters. This returns `true` if and only if the `letterChar` is one of the following: `A`, `B`, `C`, `D`, `E`, `F`, `G`, `a`, `b`, `c`, `d`, `e`, `f`, or `g`.
 ```java
 static final boolean isValid(char letterChar)
 ```
