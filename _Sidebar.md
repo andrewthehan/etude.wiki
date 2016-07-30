@@ -1,4 +1,4 @@
-# [Home](Java Music Theory API (JMTAPI))
+# [Home](Home)
 - [Installation](Installation)
 - [Object Hierarchy](Object Hierarchy)
 
