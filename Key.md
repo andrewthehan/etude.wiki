@@ -31,7 +31,7 @@
 # Description
 `Key` is one layer higher than [`Letter`](Letter) containing information about [`Accidental`](Accidental)s.
 
-Source code can be found <a href="https://github.com/andrewthehan/jmtapi/blob/master/src/main/java/jmtapi/theory/Key.java" target="_blank">here</a>.
+Source code can be found <a href="https://github.com/andrewthehan/etude/blob/master/src/main/java/etude/theory/Key.java" target="_blank">here</a>.
 
 # Methods
 ## `apply`
