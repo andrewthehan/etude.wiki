@@ -1,8 +1,9 @@
-# JMTAPI
-- [Home](Home)
-- [Installation](Installation)
 
-# How to Use
+# [Home](Home)
+- [Installation](Installation)
+- [Object Hierarchy](Object Hierarchy)
+
+# Usage
 - [Letter](Letter)
 - [Key](Key)
 - [Pitch](Pitch)
