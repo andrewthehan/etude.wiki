@@ -1,8 +1,8 @@
-# [Home](Home)
+### [Home](Home)
 - [Installation](Installation)
 - [Object Hierarchy](Object Hierarchy)
 
-# Usage
+### Usage
 - [Letter](Letter)
 - [Key](Key)
 - [Pitch](Pitch)
