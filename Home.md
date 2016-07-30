@@ -1,5 +1,3 @@
-# Java Music Theory API (JMTAPI)
-
 ## Getting Started
 - [Installation](Installation)
 - [Object Hierarchy](Object Hierarchy)
