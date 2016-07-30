@@ -2,6 +2,7 @@
 
 ## Getting Started
 - [Installation](Installation)
+- [Object Hierarchy](Object Hierarchy)
 
 ## Usage
 - [Letter](Letter)
