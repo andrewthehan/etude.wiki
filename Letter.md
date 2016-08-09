@@ -35,7 +35,7 @@ letters.add(letters.get(0));
 // prints "CDEFGABC"
 letters.forEach(System.out::print);
 ```
-The first line instantiates a `List<Letter>` containing the `Letter`s `C` to `B`. By adding `letters.get(0)`, the first `Letter` of the list, `C` is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `Letter` with the concept of an [`Accidental`](Accidental).
+The first line instantiates a `List<Letter>` containing the `Letter`s `C` to `B`. By adding `letters.get(0)`, the first `Letter` of the list, `C` is added to the end of the list. The contents of `letters` now contains the C Major scale (a special case where there are no sharps or flats). To create scales that contain sharps and flats, use [Key](Key), a `Letter` with the concept of an [`Accidental`](Accidental) or simply use [Scale](Scale).
 
 ## `fromChar`
 ### Description
